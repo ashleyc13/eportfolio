@@ -209,19 +209,11 @@
         <section class="hero">
 
             <figure class="artwork">
-
-                <img
-                    src="cover.jpg"
-                    alt="Open Window, Collioure by Henri Matisse"
-                >
-
-                <figcaption class="art-credit">
-                    Henri Matisse,
-                    <i>Open Window, Collioure</i> (1905).
-                    National Gallery of Art.
-                </figcaption>
-
-            </figure>
+    <img
+        src="headshot.jpg"
+        alt="Portrait of Ashley Chun"
+    >
+</figure>
 
             <div class="hero-text">
 
