@@ -208,11 +208,13 @@
 
         <section class="hero">
 
-            <figure class="artwork">
+           <figure class="artwork">
+
     <img
-        src="headshot.jpg"
+        src="KakaoTalk_Photo_2026-10-22-11-18-43.jpeg"
         alt="Portrait of Ashley Chun"
     >
+
 </figure>
 
             <div class="hero-text">
