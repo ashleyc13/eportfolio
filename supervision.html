@@ -1,10 +1,544 @@
+
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Supervision | Ashley Chun</title><link rel="stylesheet" href="style.css"></head><body>
-<header><p class="site-name"><a href="index.html">ASHLEY CHUN</a></p><p class="subtitle">COUNSELOR EDUCATION · UNIVERSITY OF FLORIDA</p><nav aria-label="Main navigation"><a href="cv.html">CV</a>
-<a href="research.html">Research and Scholarship</a>
-<a href="teaching.html">Teaching</a>
-<a href="counseling.html">Counseling</a>
-<a href="supervision.html" aria-current="page">Supervision</a>
-<a href="leadership.html">Leadership and Advocacy</a></nav></header>
-<main class="page"><h1>Supervision</h1><section><h2>Supervision Philosophy</h2><p>Content coming soon.</p></section><section><h2>Supervision Experience</h2><p>Content coming soon.</p></section><section><h2>Reflective Practice</h2><p>Content coming soon.</p></section></main>
-<footer>© 2026 Ashley Chun · University of Florida</footer></body></html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Supervision | Ashley Chun</title>
+
+    <style>
+
+        :root {
+            --white: #FFFFFF;
+            --banner: #F5F1FA;
+            --content: #FCFAFE;
+            --divider: #EAE4F0;
+            --text: #222222;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: var(--white);
+            color: var(--text);
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.7;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* Header */
+
+        header {
+            padding: 40px 5% 25px;
+            text-align: center;
+            background-color: var(--white);
+        }
+
+        .site-name h1 {
+            font-size: 32px;
+            font-weight: 400;
+            letter-spacing: 4px;
+            margin: 0;
+        }
+
+        .site-name p {
+            font-size: 12px;
+            letter-spacing: 2px;
+            color: #777777;
+            margin-top: 12px;
+        }
+
+        /* Navigation */
+
+        .main-nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-top: 35px;
+            padding-bottom: 25px;
+            border-bottom: 1px solid #eeeeee;
+        }
+
+        .main-nav a {
+            font-size: 14px;
+            color: #222222;
+            transition: color 0.2s;
+        }
+
+        .main-nav a:hover {
+            color: #999999;
+        }
+
+        .main-nav a.active {
+            border-bottom: 1px solid #222222;
+        }
+
+        /* Page title banner */
+
+        .page-banner {
+            width: 100%;
+            background-color: var(--banner);
+            padding: 70px 6%;
+            text-align: center;
+        }
+
+        .page-title {
+            font-size: 36px;
+            font-weight: 400;
+            letter-spacing: -0.5px;
+            line-height: 1.4;
+            margin: 0;
+            color: #222222;
+        }
+
+        /* Main content */
+
+        .supervision-background {
+            width: 100%;
+            background-color: var(--content);
+        }
+
+        .supervision-page {
+            max-width: 1150px;
+            margin: 0 auto;
+            padding: 55px 6% 75px;
+        }
+
+        .supervision-section {
+            margin-bottom: 55px;
+        }
+
+        .supervision-section:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Section headings */
+
+        .section-title {
+            font-size: 15px;
+            font-weight: 500;
+            letter-spacing: 1.5px;
+            color: #777777;
+            padding-bottom: 15px;
+            border-bottom: 1px solid var(--divider);
+            margin: 0 0 25px;
+        }
+
+        /* Supervision philosophy */
+
+        .document-card {
+            background-color: var(--white);
+            border: 1px solid var(--divider);
+            padding: 30px;
+        }
+
+        .document-info {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 25px;
+        }
+
+        .document-icon {
+            width: 40px;
+            height: 48px;
+            flex-shrink: 0;
+            color: #555555;
+        }
+
+        .document-title {
+            font-size: 19px;
+            font-weight: 500;
+            margin: 0;
+        }
+
+        .document-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .document-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 10px 20px;
+            border: 1px solid #222222;
+            background-color: transparent;
+            color: #222222;
+            font-size: 13px;
+            transition: background-color 0.2s;
+        }
+
+        .document-button:hover {
+            background-color: var(--banner);
+        }
+
+        .document-button svg {
+            width: 16px;
+            height: 16px;
+        }
+
+        /* Supervision experience */
+
+        .experience {
+            padding: 0 0 30px;
+            margin-bottom: 30px;
+            border-bottom: 1px solid var(--divider);
+        }
+
+        .experience:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .experience-date {
+            font-size: 13px;
+            color: #777777;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            margin: 0 0 12px;
+        }
+
+        .experience-title {
+            font-size: 19px;
+            font-weight: 600;
+            line-height: 1.6;
+            color: #222222;
+            margin: 0 0 12px;
+        }
+
+        .experience-location {
+            font-size: 14px;
+            font-style: italic;
+            color: #777777;
+            margin: 0 0 18px;
+        }
+
+        .experience ul {
+            padding-left: 20px;
+            margin: 0;
+        }
+
+        .experience li {
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+
+        .experience li:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: var(--white);
+            border-top: 1px solid var(--divider);
+            padding: 40px 5%;
+            text-align: center;
+            font-size: 12px;
+            color: #777777;
+        }
+
+        /* Mobile layout */
+
+        @media (max-width: 700px) {
+
+            header {
+                padding: 30px 5% 15px;
+            }
+
+            .site-name h1 {
+                font-size: 24px;
+            }
+
+            .main-nav {
+                gap: 15px;
+                margin-top: 25px;
+            }
+
+            .main-nav a {
+                font-size: 12px;
+            }
+
+            .page-banner {
+                padding: 50px 7%;
+            }
+
+            .page-title {
+                font-size: 28px;
+            }
+
+            .supervision-page {
+                padding: 40px 7% 55px;
+            }
+
+            .supervision-section {
+                margin-bottom: 40px;
+            }
+
+            .section-title {
+                font-size: 13px;
+            }
+
+            .document-card {
+                padding: 22px;
+            }
+
+            .document-title {
+                font-size: 17px;
+            }
+
+            .document-button {
+                font-size: 12px;
+                padding: 9px 14px;
+            }
+
+            .experience-title {
+                font-size: 17px;
+            }
+
+            .experience-date {
+                font-size: 12px;
+            }
+
+            .experience-location {
+                font-size: 13px;
+            }
+
+            .experience li {
+                font-size: 14px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header and navigation -->
+
+    <header>
+
+        <div class="site-name">
+
+            <h1>
+                <a href="index.html">ASHLEY CHUN</a>
+            </h1>
+
+            <p>COUNSELOR EDUCATION</p>
+
+        </div>
+
+        <nav class="main-nav">
+
+            <a href="cv.html">CV</a>
+
+            <a href="research.html">
+                Research and Scholarship
+            </a>
+
+            <a href="teaching.html">Teaching</a>
+
+            <a href="counseling.html">Counseling</a>
+
+            <a href="supervision.html"
+               class="active"
+               aria-current="page">
+                Supervision
+            </a>
+
+            <a href="leadership.html">
+                Leadership and Advocacy
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- Page title banner -->
+
+        <section class="page-banner">
+
+            <h2 class="page-title">Supervision</h2>
+
+        </section>
+
+
+        <div class="supervision-background">
+
+            <div class="supervision-page">
+
+
+                <!-- Supervision Philosophy -->
+
+                <section class="supervision-section">
+
+                    <h3 class="section-title">
+                        SUPERVISION PHILOSOPHY
+                    </h3>
+
+                    <div class="document-card">
+
+                        <div class="document-info">
+
+                            <svg class="document-icon"
+                                 xmlns="http://www.w3.org/2000/svg"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.2"
+                                 aria-hidden="true">
+
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16
+                                         a2 2 0 0 0 2 2h12
+                                         a2 2 0 0 0 2-2V8z"/>
+
+                                <path d="M14 2v6h6"/>
+                                <path d="M8 13h8"/>
+                                <path d="M8 17h8"/>
+
+                            </svg>
+
+                            <div>
+
+                                <h4 class="document-title">
+                                    Supervision Theory Paper
+                                </h4>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="document-actions">
+
+                            <a class="document-button"
+                               href="Supervision%20Theory%20Paper_Ashley%20Chun.pdf"
+                               target="_blank"
+                               rel="noopener noreferrer">
+
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                     viewBox="0 0 24 24"
+                                     fill="none"
+                                     stroke="currentColor"
+                                     stroke-width="1.5"
+                                     aria-hidden="true">
+
+                                    <path d="M13 5h6v6"/>
+                                    <path d="M19 5l-9 9"/>
+                                    <path d="M19 13v6H5V5h6"/>
+
+                                </svg>
+
+                                View PDF
+
+                            </a>
+
+
+                            <a class="document-button"
+                               href="Supervision%20Theory%20Paper_Ashley%20Chun.pdf"
+                               download>
+
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                     viewBox="0 0 24 24"
+                                     fill="none"
+                                     stroke="currentColor"
+                                     stroke-width="1.5"
+                                     aria-hidden="true">
+
+                                    <path d="M12 3v12"/>
+                                    <path d="M7 10l5 5 5-5"/>
+                                    <path d="M5 16v4h14v-4"/>
+
+                                </svg>
+
+                                Download PDF
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Supervision Experience -->
+
+                <section class="supervision-section">
+
+                    <h3 class="section-title">
+                        SUPERVISION EXPERIENCE
+                    </h3>
+
+                    <article class="experience">
+
+                        <p class="experience-date">
+                            Sep 2026 – Nov 2026
+                        </p>
+
+                        <h4 class="experience-title">
+                            Doctoral Student Supervisor
+                        </h4>
+
+                        <p class="experience-location">
+                            Counselor Education,
+                            University of Florida
+                        </p>
+
+                        <ul>
+
+                            <li>
+                                Provided individual clinical supervision
+                                to one master's student in counseling.
+                            </li>
+
+                        </ul>
+
+                    </article>
+
+                </section>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>ASHLEY CHUN</p>
+
+        <p>
+            Counselor Education | University of Florida
+        </p>
+
+        <p>&copy; 2026 Ashley Chun</p>
+
+    </footer>
+
+</body>
+
+</html>
