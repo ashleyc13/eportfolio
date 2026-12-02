@@ -98,23 +98,30 @@
             margin: 0 auto;
         }
 
-        .intro-label {
-            font-size: 11px;
-            letter-spacing: 2px;
-            color: #777777;
-        }
+        /* Philosophy quote */
 
-        .hero-text h2 {
-            font-size: clamp(36px, 5vw, 60px);
+        .hero-text h2.philosophy-quote {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: clamp(28px, 3vw, 38px);
+            font-style: italic;
             font-weight: 400;
-            line-height: 1.2;
-            letter-spacing: -1.5px;
-            margin: 25px 0;
+            line-height: 1.4;
+            letter-spacing: -0.5px;
+            margin: 0 0 10px;
+            color: #222222;
         }
 
         .hero-text p {
             font-size: 16px;
             color: #555555;
+            margin: 0 0 18px;
+        }
+
+        .hero-text .quote-author {
+            font-size: 14px;
+            color: #777777;
+            text-align: right;
+            margin: 0 0 30px;
         }
 
         /* Footer */
@@ -159,8 +166,16 @@
                 max-width: 280px;
             }
 
-            .hero-text h2 {
-                font-size: 42px;
+            .hero-text h2.philosophy-quote {
+                font-size: 30px;
+            }
+
+            .hero-text p {
+                font-size: 15px;
+            }
+
+            .hero-text .quote-author {
+                font-size: 13px;
             }
 
         }
@@ -225,25 +240,40 @@
 
             <div class="hero-text">
 
-                <span class="intro-label">
-                    WELCOME TO MY PORTFOLIO
-                </span>
-
-                <h2>
-                    Counselor.<br>
-                    Educator.<br>
-                    Researcher.
+                <h2 class="philosophy-quote">
+                    “It's the relationship that heals.”
                 </h2>
+
+                <p class="quote-author">
+                    — Irvin D. Yalom
+                </p>
 
                 <p>
                     I am a doctoral student in Counselor
                     Education at the University of Florida.
+                    Yalom's words reflect who I aspire to be
+                    in my academic and professional journey.
+                </p>
+
+                <p>
+                    My integrative counseling orientation
+                    draws on person-centered therapy,
+                    object relations theory, and cognitive
+                    behavioral therapy (CBT).
                 </p>
 
                 <p>
                     My professional interests include
-                    school counseling, counselor education,
-                    and student development.
+                    school counseling, mental health and
+                    well-being in school communities,
+                    counselor development, and
+                    evidence-based counseling interventions.
+                </p>
+
+                <p>
+                    I hope to contribute to research and
+                    practice that respond to the diverse
+                    needs of individuals and communities.
                 </p>
 
             </div>
