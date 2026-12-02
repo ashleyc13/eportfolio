@@ -8,7 +8,7 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Curriculum Vitae | Ashley Chun</title>
+    <title>Ashley Chun | Counselor Education</title>
 
     <style>
 
@@ -72,78 +72,66 @@
             color: #999999;
         }
 
-        .main-nav a.active {
-            border-bottom: 1px solid #222222;
+        /* Main introduction */
+
+        .hero {
+            max-width: 1150px;
+            margin: 60px auto 100px;
+            padding: 0 6%;
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+            gap: 60px;
+            align-items: center;
         }
 
-        /* CV section */
+        /* Profile photo */
 
-        .cv-section {
-            max-width: 1050px;
-            margin: 50px auto 80px;
-            padding: 0 5%;
+        .artwork {
+            margin: 0;
+            min-width: 0;
         }
 
-        .page-title {
-            font-size: 36px;
-            font-weight: 400;
-            letter-spacing: -0.5px;
-            text-align: center;
-            margin: 0 0 10px;
-        }
-
-        .last-updated {
-            text-align: center;
-            font-size: 13px;
-            color: #888888;
-            margin-bottom: 25px;
-        }
-
-        /* PDF links */
-
-        .cv-actions {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 15px;
-            margin-bottom: 35px;
-        }
-
-        .cv-button {
-            display: inline-block;
-            padding: 10px 24px;
-            border: 1px solid #222222;
-            font-size: 13px;
-            transition: background-color 0.2s,
-                        color 0.2s;
-        }
-
-        .cv-button:hover {
-            background-color: #222222;
-            color: #ffffff;
-        }
-
-        /* PDF viewer */
-
-        .pdf-container {
-            width: 100%;
-            height: 1000px;
-            border: 1px solid #eeeeee;
-            background-color: #f5f5f5;
-        }
-
-        .pdf-container iframe {
+        .artwork img {
             display: block;
             width: 100%;
-            height: 100%;
-            border: none;
+            max-width: 350px;
+            height: auto;
+            margin: 0 auto;
         }
 
-        .pdf-note {
-            text-align: center;
-            font-size: 12px;
-            color: #888888;
-            margin-top: 15px;
+        /* Introduction text */
+
+        .hero-text {
+            min-width: 0;
+            width: 100%;
+            container-type: inline-size;
+        }
+
+        /* Philosophy quote */
+
+        .hero-text h2.philosophy-quote {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: clamp(16px, 5.8cqw, 28px);
+            font-style: italic;
+            font-weight: 400;
+            line-height: 1.4;
+            letter-spacing: -0.5px;
+            margin: 0 0 10px;
+            color: #222222;
+            white-space: nowrap;
+        }
+
+        .hero-text .quote-author {
+            font-size: 14px;
+            color: #777777;
+            text-align: right;
+            margin: 0 0 30px;
+        }
+
+        .hero-text p {
+            font-size: 16px;
+            color: #555555;
+            margin: 0 0 18px;
         }
 
         /* Footer */
@@ -177,22 +165,28 @@
                 font-size: 12px;
             }
 
-            .cv-section {
+            .hero {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 35px;
                 margin: 30px auto 60px;
-                padding: 0 5%;
+                padding: 0 8%;
             }
 
-            .page-title {
-                font-size: 28px;
+            .artwork img {
+                max-width: 280px;
             }
 
-            .pdf-container {
-                height: 650px;
+            .hero-text h2.philosophy-quote {
+                font-size: 24px;
+                white-space: normal;
             }
 
-            .cv-button {
-                font-size: 12px;
-                padding: 10px 18px;
+            .hero-text p {
+                font-size: 15px;
+            }
+
+            .hero-text .quote-author {
+                font-size: 13px;
             }
 
         }
@@ -219,9 +213,7 @@
 
         <nav class="main-nav">
 
-            <a href="cv.html"
-               class="active"
-               aria-current="page">CV</a>
+            <a href="cv.html">CV</a>
 
             <a href="research.html">
                 Research and Scholarship
@@ -242,55 +234,60 @@
     </header>
 
 
-    <!-- Curriculum Vitae -->
+    <!-- Main homepage -->
 
     <main>
 
-        <section class="cv-section">
+        <section class="hero">
 
-            <h2 class="page-title">
-                Curriculum Vitae
-            </h2>
+            <figure class="artwork">
 
-            <p class="last-updated">
-                Last updated: December 2, 2026
-            </p>
-
-            <div class="cv-actions">
-
-                <a
-                    class="cv-button"
-                    href="CV_Ashley_Chun_2026-12-02.pdf"
-                    download
+                <img
+                    src="KakaoTalk_Photo_2026-10-22-11-18-43.jpeg"
+                    alt="Portrait of Ashley Chun"
                 >
-                    Download CV (PDF)
-                </a>
 
-                <a
-                    class="cv-button"
-                    href="CV_Ashley_Chun_2026-12-02.pdf"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    Open in New Tab
-                </a>
+            </figure>
+
+            <div class="hero-text">
+
+                <h2 class="philosophy-quote">
+                    “It's the relationship that heals.”
+                </h2>
+
+                <p class="quote-author">
+                    — Irvin D. Yalom
+                </p>
+
+                <p>
+                    I am a doctoral student in Counselor
+                    Education at the University of Florida.
+                    Yalom's words reflect who I aspire to be
+                    in my academic and professional journey.
+                </p>
+
+                <p>
+                    My integrative counseling orientation
+                    draws on person-centered therapy,
+                    object relations theory, and cognitive
+                    behavioral therapy (CBT).
+                </p>
+
+                <p>
+                    My professional interests include
+                    school counseling, mental health and
+                    well-being in school communities,
+                    counselor development, and
+                    evidence-based counseling interventions.
+                </p>
+
+                <p>
+                    I hope to contribute to research and
+                    practice that respond to the diverse
+                    needs of individuals and communities.
+                </p>
 
             </div>
-
-            <div class="pdf-container">
-
-                <iframe
-                    src="CV_Ashley_Chun_2026-12-02.pdf"
-                    title="Ashley Chun Curriculum Vitae"
-                ></iframe>
-
-            </div>
-
-            <p class="pdf-note">
-                If the PDF does not display properly,
-                please use the download or open in new tab
-                option above.
-            </p>
 
         </section>
 
