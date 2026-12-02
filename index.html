@@ -5,7 +5,6 @@
 <head>
 
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Ashley Chun | Counselor Education</title>
@@ -50,7 +49,7 @@
             margin-top: 12px;
         }
 
-        /* Navigation menu */
+        /* Navigation */
 
         .main-nav {
             display: flex;
@@ -72,14 +71,16 @@
             color: #999999;
         }
 
-        /* Main introduction */
+        /* Main content */
 
         .hero {
             max-width: 1150px;
             margin: 60px auto 100px;
             padding: 0 6%;
             display: grid;
-            grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+            grid-template-columns:
+                minmax(0, 1fr)
+                minmax(0, 1.15fr);
             gap: 60px;
             align-items: center;
         }
@@ -89,6 +90,8 @@
         .artwork {
             margin: 0;
             min-width: 0;
+            animation: photoEntrance 0.95s
+                cubic-bezier(0.2, 0.65, 0.3, 1) both;
         }
 
         .artwork img {
@@ -99,7 +102,7 @@
             margin: 0 auto;
         }
 
-        /* Introduction text */
+        /* Introduction */
 
         .hero-text {
             min-width: 0;
@@ -132,6 +135,61 @@
             font-size: 16px;
             color: #555555;
             margin: 0 0 18px;
+        }
+
+        /* Entrance animations */
+
+        @keyframes photoEntrance {
+
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+        }
+
+        @keyframes textEntrance {
+
+            from {
+                opacity: 0;
+                transform: translateY(16px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+        }
+
+        .fade-up {
+            animation: textEntrance 0.8s
+                cubic-bezier(0.2, 0.65, 0.3, 1) both;
+        }
+
+        .delay-1 {
+            animation-delay: 0.15s;
+        }
+
+        .delay-2 {
+            animation-delay: 0.30s;
+        }
+
+        .delay-3 {
+            animation-delay: 0.45s;
+        }
+
+        .delay-4 {
+            animation-delay: 0.60s;
+        }
+
+        .delay-5 {
+            animation-delay: 0.75s;
         }
 
         /* Footer */
@@ -191,6 +249,19 @@
 
         }
 
+        /* Accessibility */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .artwork,
+            .fade-up {
+                animation: none;
+                opacity: 1;
+                transform: none;
+            }
+
+        }
+
     </style>
 
 </head>
@@ -234,57 +305,88 @@
     </header>
 
 
-    <!-- Main homepage -->
+    <!-- Main content -->
 
     <main>
 
         <section class="hero">
 
+
+            <!-- Profile photo -->
+
             <figure class="artwork">
 
                 <img
                     src="KakaoTalk_Photo_2026-10-22-11-18-43.jpeg"
-                    alt="Portrait of Ashley Chun"
-                >
+                    alt="Portrait of Ashley Chun">
 
             </figure>
 
+
+            <!-- Introduction -->
+
             <div class="hero-text">
 
-                <h2 class="philosophy-quote">
+
+                <!-- Quote -->
+
+                <h2 class="philosophy-quote fade-up delay-1">
+
                     “It's the relationship that heals.”
+
                 </h2>
 
-                <p class="quote-author">
+
+                <p class="quote-author fade-up delay-1">
+
                     — Irvin D. Yalom
+
                 </p>
 
-                <p>
-                    I am a doctoral student in Counselor
-                    Education at the University of Florida.
-                    Yalom's words reflect who I aspire to be
-                    in my academic and professional journey.
+
+                <!-- First paragraph -->
+
+                <p class="fade-up delay-2">
+
+                    I am a doctoral student in Counselor Education
+                    at the University of Florida. Yalom's words
+                    reflect who I aspire to be in my academic
+                    and professional journey.
+
                 </p>
 
-                <p>
-                    My integrative counseling orientation
-                    draws on person-centered therapy,
-                    object relations theory, and cognitive
-                    behavioral therapy (CBT).
+
+                <!-- Second paragraph -->
+
+                <p class="fade-up delay-3">
+
+                    My integrative counseling orientation draws
+                    on person-centered therapy, object relations
+                    theory, and cognitive behavioral therapy (CBT).
+
                 </p>
 
-                <p>
-                    My professional interests include
-                    school counseling, mental health and
-                    well-being in school communities,
-                    counselor development, and
-                    evidence-based counseling interventions.
+
+                <!-- Third paragraph -->
+
+                <p class="fade-up delay-4">
+
+                    My professional interests include school
+                    counseling, mental health and well-being
+                    in school communities, counselor development,
+                    and evidence-based counseling interventions.
+
                 </p>
 
-                <p>
-                    I hope to contribute to research and
-                    practice that respond to the diverse
-                    needs of individuals and communities.
+
+                <!-- Fourth paragraph -->
+
+                <p class="fade-up delay-5">
+
+                    I hope to contribute to research and practice
+                    that respond to the diverse needs of
+                    individuals and communities.
+
                 </p>
 
             </div>
